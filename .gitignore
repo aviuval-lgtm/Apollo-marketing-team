@@ -1,0 +1,19 @@
+# מפתחות API. הקובץ .env.example כן נשמר בגיט
+.env
+.env.local
+.env.*.local
+
+# הגדרות מקומיות של Claude Code
+.claude/settings.local.json
+
+# קבצי מערכת
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# קבצי סנכרון של OneDrive
+*.tmp
+~$*
